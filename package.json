@@ -1,0 +1,1 @@
+{"name":"solana-wallet-alerts","private":true,"type":"module","engines":{"node":">=22"},"scripts":{"demo":"node index.js --demo","test":"node --test","start":"node index.js"},"dependencies":{"ws":"^8.23.4"}}
