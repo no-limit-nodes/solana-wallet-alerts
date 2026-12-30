@@ -55,3 +55,14 @@ Each distinct address gets its own `logsSubscribe` request with confirmed commit
 A mention can include failed transactions and activity initiated by someone else. Transfers that reference only a token account can be missed. Confirmed transactions may roll back. Links assume mainnet.
 
 The client reconnects with backoff after disconnects. Events during downtime are lost. A rejected subscription stops the process. Chat delivery is best effort, with no queue or retries. High traffic can exceed provider or chat limits.
+
+## Related repositories
+
+More open-source tools from NoLimitNodes:
+
+- [solana-copy-trading-bot](https://github.com/no-limit-nodes/solana-copy-trading-bot): Mirror a Solana wallet's buys and sells in real time
+- [pumpfun-sniper-bot](https://github.com/no-limit-nodes/pumpfun-sniper-bot): Open-source pump.fun sniper bot with paper trading by default
+- [SOL-dex-arbitrage-scanner](https://github.com/no-limit-nodes/SOL-dex-arbitrage-scanner): Rank Solana DEX arbitrage opportunities by net edge after fees
+- [solana-wallet-pnl-tracker](https://github.com/no-limit-nodes/solana-wallet-pnl-tracker): Estimate realized PnL and open positions for a Solana wallet
+
+See [all NoLimitNodes repositories](https://github.com/no-limit-nodes).
